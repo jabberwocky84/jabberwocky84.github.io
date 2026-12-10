@@ -503,6 +503,14 @@ section{padding:110px 0}
 .about-links a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:15px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;padding:26px 24px 18px;border-bottom:1px solid #1D1F29;font-size:14px}
 .foot-links a{color:#B9BDC9}.foot-links a:hover{color:#fff}
+.svc-prom{margin:14px 0 18px;color:var(--ink-soft);font-size:16.5px}
+.svc-res{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+.svc-res li{position:relative;padding-left:24px;font-weight:500;color:var(--ink);font-size:15.5px}
+.svc-res li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.svc-proof{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.svc-feat .svc-proof{margin-top:0}
+.svc-feat .svc-res{margin:0;gap:16px;padding-top:6px}
+.svc-feat .svc-res li{font-size:17px}
 /* v7: hero підлаштовується під висоту екрана - кнопка завжди видно одразу */
 @media (min-width:961px){
   .hero{padding:clamp(108px,19vh,190px) 0 clamp(56px,10vh,96px)}
@@ -586,11 +594,6 @@ html:not(.js) .marquee-track{animation:none}
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Zarządzanie strategiczne <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Zarządzanie finansami <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Analityka biznesowa <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Granty <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>KPI <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Budżetowanie <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Optymalizacja kosztów <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Zarządzanie zmianą <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
-  </div>
-</div>
 
 <div class="stats" aria-label="Kluczowe liczby">
   <div class="wrap">
@@ -606,10 +609,9 @@ html:not(.js) .marquee-track{animation:none}
     <div class="sec-head rv">
       <p class="eyebrow">Usługi</p>
       <h2 class="h2">W czym pomagamy</h2>
-      <p>Cztery obszary, a u podstaw każdego - praktyka menedżera, który osobiście przeszedł przez te procesy, a nie teoria z podręcznika.</p>
+      <p>Cztery obszary. U podstaw każdego - doświadczenie menedżera, a nie teoria z podręcznika.</p>
     </div>
     <div class="services-grid">
-
       <article class="svc svc-feat rv">
         <div class="feat-grid">
           <div>
@@ -619,30 +621,11 @@ html:not(.js) .marquee-track{animation:none}
 <circle cx="29" cy="27" r="2" fill="#4169E1"/>
 <path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
 </svg></div>
-            <div class="svc-top">
-              <h3>Zarządzanie strategiczne</h3>
-              <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </div>
-            <p>Strategia, która staje się codzienną praktyką: jasne cele, wskaźniki, odpowiedzialni i kontrola realizacji. Od diagnozy do mierzalnych zmian - dla placówek medycznych, samorządów i firm.</p>
-            <p class="svc-for">Dla kierowników i właścicieli placówek medycznych, placówek edukacyjnych, samorządów i firm</p>
+            <div class="svc-top"><h3>Zarządzanie strategiczne</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <p class="svc-prom">Strategia, która staje się codzienną praktyką, a nie dokumentem na półkę.</p>
+            <p class="svc-proof">Strategie rozwoju na lata 2027-2031 dla szpitala wieloprofilowego i placówki edukacyjnej.</p>
           </div>
-          <div class="feat-details">
-            <details open>
-              <summary>Co obejmuje</summary>
-              <ul>
-                <li>Diagnoza organizacji: finanse, procesy, struktura</li>
-                <li>Strategia rozwoju z celami, kierunkami i wskaźnikami</li>
-                <li>Kaskadowanie celów do poziomu działów i KPI</li>
-                <li>Klasyczny system zarządzania - planowanie, organizacja, motywacja, kontrola</li>
-                <li>Optymalizacja struktury, standardy i procedury (SOP)</li>
-                <li>Transformacja placówek medycznych zgodnie z reformą Ministerstwa Zdrowia</li>
-              </ul>
-            </details>
-            <details>
-              <summary>Potwierdzone w praktyce</summary>
-              <p>Strategie rozwoju na lata 2027-2031 dla szpitala wieloprofilowego i szkoły jazdy - z celami, działaniami, odpowiedzialnymi i systemem monitoringu; system zarządzania wdrożony w szpitalu obwodowym; reorganizacje działów w banku i szpitalu.</p>
-            </details>
-          </div>
+          <div><ul class="svc-res"><li>Jasne cele i priorytety na 3-5 lat</li><li>Wskaźniki i odpowiedzialni na każdym poziomie</li><li>Regularna kontrola realizacji i raportowanie dla założyciela</li></ul></div>
         </div>
       </article>
 
@@ -654,26 +637,10 @@ html:not(.js) .marquee-track{animation:none}
 <path d="M32 23l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
 <path d="M34.5 13.5H42V21" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Zarządzanie finansami</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Finanse, którymi można zarządzać: przejrzysty budżet, kontrola kosztów i rezerwy znalezione bez szkody dla jakości.</p>
-        <details>
-          <summary>Co obejmuje</summary>
-          <ul>
-            <li>Audyt planu finansowego i struktury kosztów</li>
-            <li>Budżetowanie i kontrola realizacji budżetu</li>
-            <li>Optymalizacja kosztów i outsourcing funkcji pomocniczych</li>
-            <li>Planowanie zakupów i koszt usług</li>
-            <li>Model finansowy i scenariusze na 3 lata</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Potwierdzone w praktyce</summary>
-          <p>Zarządzanie rocznym budżetem szpitala do 250 mln UAH; obniżenie kosztów bez utraty jakości dzięki outsourcingowi wyżywienia, sprzątania i ochrony; skuteczne kontraktowanie z Narodową Służbą Zdrowia Ukrainy i stabilne finansowanie.</p>
-        </details>
-        <p class="svc-for">Dla kierowników i działów finansowych placówek medycznych, przedsiębiorstw komunalnych i firm</p>
+        <div class="svc-top"><h3>Zarządzanie finansami</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Finanse, którymi można zarządzać: przejrzysty budżet i rezerwy bez utraty jakości.</p>
+        <ul class="svc-res"><li>Zrównoważony plan finansowy</li><li>Kontrola kosztów i znalezione rezerwy</li><li>Uzasadnione decyzje na lata do przodu</li></ul>
+        <p class="svc-proof">Roczny budżet szpitala do 250 mln UAH pod osobistą odpowiedzialnością.</p>
       </article>
 
       <article class="svc rv d1">
@@ -684,26 +651,10 @@ html:not(.js) .marquee-track{animation:none}
 <path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Analityka biznesowa</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Decyzje oparte na danych, a nie na intuicji: przejrzysty system wskaźników, który pokazuje rzeczywisty stan rzeczy.</p>
-        <details>
-          <summary>Co obejmuje</summary>
-          <ul>
-            <li>Opracowanie i wdrożenie systemów KPI</li>
-            <li>Panele analityczne i dashboardy</li>
-            <li>Analiza wskaźników finansowych i struktury kosztów</li>
-            <li>Analiza portfela klientów i produktów</li>
-            <li>Regularny raport dla kierownika</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Potwierdzone w praktyce</summary>
-          <p>Systemy KPI wdrożone w działach banku i szpitala; poprawa wyników finansowych bankowości detalicznej oddziału; dashboardy, z których kierownictwo korzysta codziennie.</p>
-        </details>
-        <p class="svc-for">Dla kierowników placówek medycznych, instytucji finansowych i właścicieli firm</p>
+        <div class="svc-top"><h3>Analityka biznesowa</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Decyzje oparte na danych, a nie na intuicji.</p>
+        <ul class="svc-res"><li>System kluczowych wskaźników (KPI)</li><li>Przejrzysty obraz działalności dla kierownictwa</li><li>Raportowanie, z którego naprawdę się korzysta</li></ul>
+        <p class="svc-proof">Systemy KPI wdrożone w banku i szpitalu obwodowym.</p>
       </article>
 
       <article class="svc rv d2">
@@ -713,26 +664,10 @@ html:not(.js) .marquee-track{animation:none}
 <circle cx="33" cy="33" r="8.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
 <path d="M29.5 33l2.5 2.5 5-5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Granty</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Finansowanie grantowe jako realne źródło rozwoju: wsparcie w całym cyklu - od pomysłu do raportu dla darczyńcy.</p>
-        <details>
-          <summary>Co obejmuje</summary>
-          <ul>
-            <li>Analiza projektu i dobór programów grantowych</li>
-            <li>Przygotowanie wniosku grantowego „pod klucz”</li>
-            <li>Budżet projektu i matryca logiczna</li>
-            <li>Wsparcie w realizacji projektu</li>
-            <li>Przygotowanie sprawozdań dla darczyńców</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Potwierdzone w praktyce</summary>
-          <p>Doświadczenie w pisaniu wniosków grantowych połączone z ponad 20 latami planowania finansowego w instytucjach na szczeblu regionalnym: wnioski przekonujące dla darczyńców i budżety, które przechodzą kontrole.</p>
-        </details>
-        <p class="svc-for">Dla placówek medycznych, organizacji pozarządowych, samorządów oraz małych i średnich firm</p>
+        <div class="svc-top"><h3>Granty</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Finansowanie grantowe jako realne źródło rozwoju.</p>
+        <ul class="svc-res"><li>Programy zgodne z Twoimi celami</li><li>Przekonujący wniosek i uzasadniony budżet</li><li>Wsparcie aż do raportu dla donatora</li></ul>
+        <p class="svc-proof">Ponad 20 lat planowania finansowego - budżety, które przechodzą kontrole donatorów.</p>
       </article>
 
       <article class="svc svc-feat rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
@@ -770,32 +705,6 @@ html:not(.js) .marquee-track{animation:none}
           <b>Podejście - <i>nastawione na wynik</i></b>
           <span>Nie zostawiamy rekomendacji na papierze - wspieramy wdrożenie aż do mierzalnych zmian</span>
         </div>
-    </div>
-    <div class="comp-grid">
-      <div class="comp rv">
-        <h3>Porządkujemy finanse</h3>
-        <p>Budżetowanie, kontrola wykonania i szukanie oszczędności bez szkody dla jakości - na budżetach w skali regionu.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Zamieniamy cele w system</h3>
-        <p>Strategia rozwoju, KPI dla każdego działu, kontrola realizacji i korygowanie planów. Opracowane strategie zostały wdrożone i działają w dużych organizacjach - a nie leżą w szufladzie.</p>
-      </div>
-      <div class="comp rv">
-        <h3>Znajdujemy, gdzie tracisz pieniądze</h3>
-        <p>Outsourcing funkcji pomocniczych, reorganizacja działów, standardy i procedury (SOP). Efekt - niższe koszty bez utraty jakości, sprawdzone w placówce zatrudniającej setki pracowników.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Przeprowadzamy placówki medyczne przez reformę</h3>
-        <p>Transformacja placówki zgodnie z reformą ochrony zdrowia w Ukrainie: plan finansowy i klasyczny system zarządzania - planowanie, organizowanie, motywowanie, kontrola. Droga przebyta od środka - z odpowiedzialnością menedżera, a nie obserwatora.</p>
-      </div>
-      <div class="comp rv">
-        <h3>Pracujemy według standardów korporacyjnych</h3>
-        <p>Procesy, raportowanie i analityka według praktyk międzynarodowych korporacji, w tym doświadczenie w zarządzaniu finansami firm w USA.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Szkolimy Twoje zespoły</h3>
-        <p>Zmiany działają tylko wtedy, gdy ludzie je rozumieją. Przekazujemy wiedzę systemowo - doświadczenie w wykładaniu zarządzania na uczelni wykorzystujemy w szkoleniu zespołów klientów.</p>
-      </div>
     </div>
   </div>
 </section>

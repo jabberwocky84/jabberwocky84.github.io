@@ -502,6 +502,14 @@ section{padding:110px 0}
 .about-links a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:15px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;padding:26px 24px 18px;border-bottom:1px solid #1D1F29;font-size:14px}
 .foot-links a{color:#B9BDC9}.foot-links a:hover{color:#fff}
+.svc-prom{margin:14px 0 18px;color:var(--ink-soft);font-size:16.5px}
+.svc-res{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+.svc-res li{position:relative;padding-left:24px;font-weight:500;color:var(--ink);font-size:15.5px}
+.svc-res li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5.5 4H12v6.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.svc-proof{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12.5px;line-height:1.6;color:var(--muted)}
+.svc-feat .svc-proof{margin-top:0}
+.svc-feat .svc-res{margin:0;gap:16px;padding-top:6px}
+.svc-feat .svc-res li{font-size:17px}
 /* v7: hero підлаштовується під висоту екрана - кнопка завжди видно одразу */
 @media (min-width:961px){
   .hero{padding:clamp(108px,19vh,190px) 0 clamp(56px,10vh,96px)}
@@ -618,11 +626,6 @@ html:not(.js) .marquee-track{animation:none}
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Стратегічний менеджмент <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Фінансовий менеджмент <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Бізнес-аналітика <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Гранти <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>KPI <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Бюджетування <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Оптимізація витрат <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Менеджмент змін <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
-  </div>
-</div>
 
 <div class="stats" aria-label="Ключові показники">
   <div class="wrap">
@@ -638,10 +641,9 @@ html:not(.js) .marquee-track{animation:none}
     <div class="sec-head rv">
       <p class="eyebrow">Послуги</p>
       <h2 class="h2">Чим ми допомагаємо</h2>
-      <p>Чотири напрями, в основі кожного - практика керівника, який особисто проходив ці процеси, а не теорія з підручника.</p>
+      <p>Чотири напрями. В основі кожного - досвід керівника, а не теорія з підручника.</p>
     </div>
     <div class="services-grid">
-
       <article class="svc svc-feat rv">
         <div class="feat-grid">
           <div>
@@ -651,31 +653,12 @@ html:not(.js) .marquee-track{animation:none}
 <circle cx="29" cy="27" r="2" fill="#4169E1"/>
 <path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
 </svg></div>
-            <div class="svc-top">
-              <h3>Стратегічний менеджмент</h3>
-              <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </div>
-            <p>Стратегія, яка стає щоденною практикою: чіткі цілі, показники, відповідальні та контроль виконання. Від діагностики до вимірюваних змін - для медичних закладів, громад і бізнесу.</p>
-            <p class="svc-for">Для керівників і власників медзакладів, навчальних закладів, громад і бізнесу</p>
+            <div class="svc-top"><h3>Стратегічний менеджмент</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <p class="svc-prom">Стратегія, яка стає щоденною практикою, а не документом для полиці.</p>
+            <p class="svc-proof">Стратегії розвитку на 2027-2031 роки для багатопрофільної лікарні та навчального закладу.</p>
             <a class="svc-more ua-only" href="/posluhy/stratehichnyi-menedzhment/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
-          <div class="feat-details">
-            <details open>
-              <summary>Що входить</summary>
-              <ul>
-                <li>Діагностика організації: фінанси, процеси, структура</li>
-                <li>Стратегія розвитку з цілями, напрямами та індикаторами</li>
-                <li>Каскадування цілей до рівня підрозділів і KPI</li>
-                <li>Класична система менеджменту - планування, організація, мотивація, контроль</li>
-                <li>Оптимізація оргструктури, стандарти й регламенти (СОПи)</li>
-                <li>Трансформація медзакладів відповідно до реформи МОЗ</li>
-              </ul>
-            </details>
-            <details>
-              <summary>Підтверджено практикою</summary>
-              <p>Стратегії розвитку на 2027-2031 роки для багатопрофільної лікарні та автошколи - з цілями, заходами, відповідальними й системою моніторингу; система менеджменту, впроваджена в обласній лікарні; реорганізації підрозділів у банку та лікарні.</p>
-            </details>
-          </div>
+          <div><ul class="svc-res"><li>Чіткі цілі та пріоритети на 3-5 років</li><li>Показники й відповідальні на кожному рівні</li><li>Регулярний контроль виконання і звітність для засновника</li></ul></div>
         </div>
       </article>
 
@@ -687,27 +670,11 @@ html:not(.js) .marquee-track{animation:none}
 <path d="M32 23l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
 <path d="M34.5 13.5H42V21" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Фінансовий менеджмент</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Фінанси, якими можна керувати: прозорий бюджет, контроль витрат і резерви, знайдені без шкоди для якості.</p>
-        <details>
-          <summary>Що входить</summary>
-          <ul>
-            <li>Аудит фінансового плану та структури витрат</li>
-            <li>Бюджетування і контроль виконання бюджету</li>
-            <li>Оптимізація витрат і аутсорсинг непрофільних функцій</li>
-            <li>Планування закупівель і собівартість послуг</li>
-            <li>Фінансова модель і сценарії на 3 роки</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Підтверджено практикою</summary>
-          <p>Управління річним бюджетом лікарні до 250 млн грн; скорочення витрат без втрати якості завдяки аутсорсингу харчування, клінінгу та охорони; успішне контрактування з НСЗУ і стабільне фінансування закладу.</p>
-        </details>
-        <p class="svc-for">Для керівників і фінансових служб медзакладів, комунальних підприємств і бізнесу</p>
-            <a class="svc-more ua-only" href="/posluhy/finansovyi-menedzhment/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="svc-top"><h3>Фінансовий менеджмент</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Фінанси, якими можна керувати: прозорий бюджет і резерви без втрати якості.</p>
+        <ul class="svc-res"><li>Збалансований фінансовий план</li><li>Контроль витрат і знайдені резерви</li><li>Обґрунтовані рішення на роки вперед</li></ul>
+        <p class="svc-proof">Річний бюджет лікарні до 250 млн грн під особистою відповідальністю.</p>
+        <a class="svc-more ua-only" href="/posluhy/finansovyi-menedzhment/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc rv d1">
@@ -718,27 +685,11 @@ html:not(.js) .marquee-track{animation:none}
 <path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Бізнес-аналітика</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Рішення на основі даних, а не інтуїції: прозора система показників, яка показує реальний стан справ.</p>
-        <details>
-          <summary>Що входить</summary>
-          <ul>
-            <li>Розробка та впровадження систем KPI</li>
-            <li>Аналітичні панелі та дашборди</li>
-            <li>Аналіз фінансових показників і структури витрат</li>
-            <li>Аналіз клієнтського портфеля та продуктів</li>
-            <li>Регулярний звіт для керівника</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Підтверджено практикою</summary>
-          <p>Впроваджені KPI-системи для підрозділів банку та лікарні; підвищення фінансових показників роздрібного бізнесу філіалу; дашборди, якими керівництво користується щодня.</p>
-        </details>
-        <p class="svc-for">Для керівників медзакладів, фінансових установ і власників бізнесу</p>
-            <a class="svc-more ua-only" href="/posluhy/biznes-analityka/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="svc-top"><h3>Бізнес-аналітика</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Рішення на основі даних, а не інтуїції.</p>
+        <ul class="svc-res"><li>Система ключових показників (KPI)</li><li>Прозора картина діяльності для керівника</li><li>Звітність, якою справді користуються</li></ul>
+        <p class="svc-proof">Системи KPI, впроваджені в банку та обласній лікарні.</p>
+        <a class="svc-more ua-only" href="/posluhy/biznes-analityka/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc rv d2">
@@ -748,27 +699,11 @@ html:not(.js) .marquee-track{animation:none}
 <circle cx="33" cy="33" r="8.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
 <path d="M29.5 33l2.5 2.5 5-5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top">
-          <h3>Гранти</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Грантове фінансування як реальний ресурс розвитку: супровід усього циклу - від ідеї до звіту перед донором.</p>
-        <details>
-          <summary>Що входить</summary>
-          <ul>
-            <li>Аналіз проєкту та підбір грантових програм</li>
-            <li>Написання грантової заявки «під ключ»</li>
-            <li>Бюджет проєкту та логіко-структурна матриця</li>
-            <li>Супровід реалізації проєкту</li>
-            <li>Підготовка звітності перед донорами</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Підтверджено практикою</summary>
-          <p>Досвід написання грантових заявок поєднано з 20+ роками фінансового планування на рівні обласних установ: заявки переконливі для донорів, а бюджети витримують перевірки.</p>
-        </details>
-        <p class="svc-for">Для медзакладів, громадських організацій, громад, малого та середнього бізнесу</p>
-            <a class="svc-more ua-only" href="/posluhy/hranty/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="svc-top"><h3>Гранти</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <p class="svc-prom">Грантове фінансування як реальний ресурс розвитку.</p>
+        <ul class="svc-res"><li>Програми, що відповідають вашим цілям</li><li>Переконлива заявка й обґрунтований бюджет</li><li>Супровід до звіту перед донором</li></ul>
+        <p class="svc-proof">20+ років фінансового планування - бюджети, що витримують перевірки донорів.</p>
+        <a class="svc-more ua-only" href="/posluhy/hranty/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc svc-feat rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
@@ -847,32 +782,6 @@ html:not(.js) .marquee-track{animation:none}
           <b>Підхід - <i>до результату</i></b>
           <span>Не залишаємо рекомендації на папері - супроводжуємо впровадження до вимірюваних змін</span>
         </div>
-    </div>
-    <div class="comp-grid">
-      <div class="comp rv">
-        <h3>Наводимо лад у фінансах</h3>
-        <p>Бюджетування, контроль виконання та пошук резервів економії без шкоди для якості - на бюджетах обласного масштабу.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Перетворюємо цілі на систему</h3>
-        <p>Стратегія розвитку, KPI для кожного підрозділу, контроль виконання та коригування планів. Розроблені стратегії впроваджені й працюють у великих організаціях - а не лежать у шухляді.</p>
-      </div>
-      <div class="comp rv">
-        <h3>Знаходимо, де ви втрачаєте гроші</h3>
-        <p>Аутсорсинг непрофільних функцій, реорганізація підрозділів, стандарти та регламенти (СОПи). Результат - скорочення витрат без втрати якості, перевірено у закладі з сотнями працівників.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Проводимо медзаклади через реформу</h3>
-        <p>Трансформація закладу відповідно до реформи МОЗ: фінансовий план і класична система менеджменту - планування, організація, мотивація, контроль. Цей шлях пройдено зсередини - з відповідальністю керівника, а не спостерігача.</p>
-      </div>
-      <div class="comp rv">
-        <h3>Працюємо за корпоративними стандартами</h3>
-        <p>Процеси, звітність і аналітика - за практиками міжнародних корпорацій, включно з досвідом фінансового керівництва для компаній у США.</p>
-      </div>
-      <div class="comp rv d1">
-        <h3>Навчаємо ваші команди</h3>
-        <p>Зміни працюють лише тоді, коли їх розуміють люди. Передаємо знання системно - досвід викладання менеджменту в університеті застосовуємо в навчанні команд клієнтів.</p>
-      </div>
     </div>
   </div>
 </section>
