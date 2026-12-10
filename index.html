@@ -691,11 +691,12 @@ html:not(.js) .marquee-track{animation:none}
         <p class="eyebrow">Безкоштовний матеріал</p>
         <h2 class="h2">Чек-лист керівника КНП</h2>
         <p class="lm-sub">10 кроків до фінансової стійкості закладу: фінплан, доходи, пакети НСЗУ, витрати, кадри і звітність. 30 пунктів, які можна пройти приблизно за 15 хвилин.</p>
-        <form id="lm-form" class="lm-form" action="https://formsubmit.co/kyryliuk.consulting@gmail.com" method="POST" novalidate>
-          <input type="hidden" name="_subject" value="Запит чек-листа КНП з сайту">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="https://kyryliuk-consulting.com.ua/checklist-knp.pdf">
-          <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <form id="lm-form" class="lm-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="b75ae886-725d-4a84-b6ac-7d76104ec132">
+          <input type="hidden" name="subject" value="Запит чек-листа КНП з сайту">
+          <input type="hidden" name="from_name" value="Kyryliuk Consulting website">
+          <input type="hidden" name="redirect" value="https://kyryliuk-consulting.com.ua/checklist-knp.pdf">
+          <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
           <div class="lm-fields">
             <div class="fld">
               <label for="lm-name">Імʼя</label>
@@ -789,12 +790,13 @@ html:not(.js) .marquee-track{animation:none}
       </ul>
     </div>
     <div class="form-card rv d1" id="zayavka">
-      <form id="lead-form" action="https://formsubmit.co/kyryliuk.consulting@gmail.com" method="POST" novalidate>
+      <form id="lead-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="b75ae886-725d-4a84-b6ac-7d76104ec132">
+        <input type="hidden" name="from_name" value="Kyryliuk Consulting website">
         <h3>Заявка на консультацію</h3>
         <p class="f-sub">Заповнення займе менше хвилини.</p>
-        <input type="hidden" name="_subject" value="Нова заявка з сайту kyryliuk-consulting.com.ua">
-        <input type="hidden" name="_template" value="table">
-        <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="subject" value="Нова заявка з сайту kyryliuk-consulting.com.ua">
+        <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
         <div class="fld">
           <label for="f-name">Імʼя</label>
           <input id="f-name" name="Імʼя" type="text" autocomplete="name" placeholder="Як до вас звертатися" aria-describedby="e-name" required>
@@ -972,18 +974,18 @@ if(marks.length && !reduce){
     e.preventDefault();
     alertBox.classList.remove('show');
     if(!validate()) return;
-    if(form.querySelector('[name="_honey"]').value){ card.classList.add('sent'); return; }
+    if(form.querySelector('[name="botcheck"]').value){ card.classList.add('sent'); return; }
     var data = {};
     new FormData(form).forEach(function(v, k){
       if(k === 'Напрям'){ data[k] = data[k] ? data[k] + ', ' + v : v; }
-      else if(k !== '_honey'){ data[k] = v; }
+      else if(k !== 'botcheck'){ data[k] = v; }
     });
     var c = contactF.value.trim();
-    if(isEmail(c)) data._replyto = c;
+    if(isEmail(c)) data.replyto = c;
     busy(true);
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
     var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 15000);
-    fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    fetch(form.action, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(data),
@@ -1043,13 +1045,13 @@ if(marks.length && !reduce){
   f.addEventListener('submit', function(e){
     e.preventDefault(); al.classList.remove('show');
     if(!check()) return;
-    if(f.querySelector('[name="_honey"]').value){ card.classList.add('sent'); return; }
+    if(f.querySelector('[name="botcheck"]').value){ card.classList.add('sent'); return; }
     busy(true);
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
     var t = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 15000);
-    fetch(f.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+    fetch(f.action, {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: 'Запит чек-листа КНП з сайту', _template: 'table', 'Імʼя': nm.value.trim(), 'Email': em.value.trim(), _replyto: em.value.trim() }),
+      body: JSON.stringify({ access_key: f.querySelector('[name="access_key"]').value, subject: 'Запит чек-листа КНП з сайту', from_name: 'Kyryliuk Consulting website', 'Імʼя': nm.value.trim(), 'Email': em.value.trim(), replyto: em.value.trim() }),
       signal: ctrl ? ctrl.signal : undefined
     }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && String(j.success) === 'true'; }); })
       .then(function(ok){
