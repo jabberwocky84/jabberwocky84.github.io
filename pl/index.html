@@ -4,7 +4,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Kyryliuk Consulting - zarządzanie strategiczne, finanse, analityka biznesowa, granty</title>
+<title>Doradztwo w zarządzaniu strategicznym - Kyryliuk Consulting</title>
 <!-- build: v6-multilang -->
 <meta name="description" content="Kyryliuk Consulting: zarządzanie strategiczne i finansowe, analityka biznesowa oraz granty dla placówek medycznych, samorządów i firm. Równe · cała Ukraina · online.">
 <meta property="og:title" content="Kyryliuk Consulting - zarządzanie, które działa">
@@ -28,15 +28,35 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": [
+    "Organization",
+    "ProfessionalService"
+  ],
+  "@id": "https://kyryliuk-consulting.com.ua/#org",
   "name": "Kyryliuk Consulting",
-  "url": "https://kyryliuk-consulting.com.ua/pl/",
-  "image": "https://kyryliuk-consulting.com.ua/og-image-pl.png",
   "alternateName": "Кирилюк Консалтинг",
+  "url": "https://kyryliuk-consulting.com.ua/pl/",
+  "logo": "https://kyryliuk-consulting.com.ua/logo.png",
+  "image": "https://kyryliuk-consulting.com.ua/og-image-pl.png",
+  "slogan": "Zarządzanie, które działa",
   "description": "Doradztwo w zakresie zarządzania strategicznego i finansowego, analityki biznesowej oraz grantów.",
   "email": "kyryliuk.consulting@gmail.com",
   "telephone": "+380500275821",
-  "areaServed": "UA",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+380500275821",
+    "email": "kyryliuk.consulting@gmail.com",
+    "availableLanguage": [
+      "uk",
+      "en",
+      "pl"
+    ]
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Ukraina"
+  },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Równe",
@@ -48,6 +68,45 @@
     "Analityka biznesowa",
     "Granty"
   ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Usługi",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Zarządzanie strategiczne"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Zarządzanie finansami"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Analityka biznesowa"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Granty"
+        }
+      }
+    ]
+  },
+  "founder": {
+    "@type": "Person",
+    "@id": "https://kyryliuk-consulting.com.ua/eksperty/anatolii-kyryliuk/#person",
+    "name": "Anatolii Kyryliuk"
+  },
   "inLanguage": "pl"
 }
 </script>
@@ -438,6 +497,12 @@ section{padding:110px 0}
 }
 
 .feat-grid .svc-top+p{margin:14px 0 18px;color:var(--ink-soft);font-size:16.5px}
+.svc-more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;font-size:14.5px;color:var(--blue-dark)}
+.svc-more:hover{color:var(--blue)}
+.about-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px!important}
+.about-links a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:15px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;padding:26px 24px 18px;border-bottom:1px solid #1D1F29;font-size:14px}
+.foot-links a{color:#B9BDC9}.foot-links a:hover{color:#fff}
 /* v7: hero підлаштовується під висоту екрана - кнопка завжди видно одразу */
 @media (min-width:961px){
   .hero{padding:clamp(108px,19vh,190px) 0 clamp(56px,10vh,96px)}
