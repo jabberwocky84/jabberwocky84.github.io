@@ -4,11 +4,11 @@
 <script>document.documentElement.classList.add("js")</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Kyryliuk Consulting - медичний менеджмент, гранти, бізнес-аналітика, стратегія</title>
+<title>Kyryliuk Consulting - стратегічний менеджмент, фінанси, бізнес-аналітика, гранти</title>
 <!-- build: v6-multilang-ua -->
-<meta name="description" content="Кирилюк Консалтинг: управлінські рішення для медичних закладів та бізнесу. Медичний менеджмент, гранти, бізнес-аналітика та стратегія. Рівне · вся Україна · онлайн.">
-<meta property="og:title" content="Kyryliuk Consulting - управлінські рішення, які працюють">
-<meta property="og:description" content="Медичний менеджмент, гранти, бізнес-аналітика та стратегія. 20+ років управлінського досвіду.">
+<meta name="description" content="Кирилюк Консалтинг: стратегічний і фінансовий менеджмент, бізнес-аналітика та гранти для медичних закладів, громад і бізнесу. Рівне · вся Україна · онлайн.">
+<meta property="og:title" content="Kyryliuk Consulting - менеджмент, який працює">
+<meta property="og:description" content="Стратегічний і фінансовий менеджмент, бізнес-аналітика та гранти. 20+ років досвіду на топ-позиціях.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:url" content="https://kyryliuk-consulting.com.ua/">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://kyryliuk-consulting.com.ua/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kyryliuk Consulting - управлінські рішення, які працюють">
+<meta property="og:image:alt" content="Kyryliuk Consulting - менеджмент, який працює">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://kyryliuk-consulting.com.ua/og-image.png">
 <link rel="canonical" href="https://kyryliuk-consulting.com.ua/">
@@ -33,12 +33,12 @@
   "url": "https://kyryliuk-consulting.com.ua/",
   "image": "https://kyryliuk-consulting.com.ua/og-image.png",
   "alternateName": "Кирилюк Консалтинг",
-  "description": "Консалтинг у сфері медичного менеджменту, грантів, бізнес-аналітики та стратегії.",
+  "description": "Консалтинг зі стратегічного та фінансового менеджменту, бізнес-аналітики і грантів.",
   "email": "kyryliuk.consulting@gmail.com",
   "telephone": "+380500275821",
   "areaServed": "UA",
   "address": {"@type": "PostalAddress", "addressLocality": "Рівне", "addressCountry": "UA"},
-  "knowsAbout": ["Медичний менеджмент", "Гранти", "Бізнес-аналітика", "Стратегія"]
+  "knowsAbout": ["Стратегічний менеджмент", "Фінансовий менеджмент", "Бізнес-аналітика", "Гранти"]
 }
 </script>
 <meta name="theme-color" content="#101116">
@@ -427,6 +427,30 @@ section{padding:110px 0}
   .nav .lang a{padding:8px 12px}
 }
 
+.feat-grid .svc-top+p{margin:14px 0 18px;color:var(--ink-soft);font-size:16.5px}
+/* v7: hero підлаштовується під висоту екрана - кнопка завжди видно одразу */
+@media (min-width:961px){
+  .hero{padding:clamp(108px,19vh,190px) 0 clamp(56px,10vh,96px)}
+  .hero h1{font-size:clamp(44px,min(7.2vw,12.5vh),80px)}
+  .hero-sub{margin:clamp(14px,3.2vh,28px) 0 clamp(18px,4vh,36px);font-size:clamp(16px,2.3vh,18px)}
+  .hero-note{margin-top:clamp(10px,2vh,20px)}
+  .hero .eyebrow{margin-bottom:clamp(10px,2vh,18px)}
+  .hero-card .kpi-card{transform-origin:right center}
+}
+@media (min-width:961px) and (max-height:700px){
+  .hero-card .kpi-card{transform:scale(.88)}
+}
+@media (max-width:960px) and (min-width:761px){
+  .hero{padding-top:clamp(104px,16vh,140px)}
+}
+@media (max-width:760px){
+  .hero{padding-top:clamp(88px,15vh,118px)}
+  .hero h1{font-size:clamp(33px,min(10.5vw,7.6vh),54px)}
+}
+@media (max-width:760px) and (max-height:620px){
+  .hero-sub{font-size:15.5px;margin:16px 0 20px}
+  .hero .eyebrow{margin-bottom:10px}
+}
 /* ===== lead magnet ===== */
 .lead-mag{padding:0 0 104px}
 .lm-card{display:grid;grid-template-columns:.62fr 1.38fr;gap:56px;align-items:center;background:var(--tint);border-radius:24px;padding:48px 56px;position:relative;overflow:hidden}
@@ -493,13 +517,12 @@ html:not(.js) .marquee-track{animation:none}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow fade">Кирилюк Консалтинг · Рівне · <span style="white-space:nowrap">вся Україна · онлайн</span></p>
+      <p class="eyebrow fade"><span>Кирилюк Консалтинг · Рівне · <span style="white-space:nowrap">вся Україна · онлайн</span></span></p>
       <h1>
-        <span class="mask"><span class="line">Управлінські</span></span>
-        <span class="mask"><span class="line">рішення,</span></span>
-        <span class="mask"><span class="line accent">які <span style="white-space:nowrap">працюють <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" style="width:.62em;height:.62em;display:inline-block;vertical-align:.02em"><path d="M3.5 12.5 12.5 3.5M5 3.5h7.5V11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></span>
+        <span class="mask"><span class="line">Менеджмент,</span></span>
+        <span class="mask"><span class="line accent">який <span style="white-space:nowrap">працює <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" style="width:.62em;height:.62em;display:inline-block;vertical-align:.02em"><path d="M3.5 12.5 12.5 3.5M5 3.5h7.5V11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></span>
       </h1>
-      <p class="hero-sub fade">Консалтинг у сфері медичного менеджменту, грантів, бізнес-аналітики та стратегії. Понад 20 років керування на топ-позиціях у банківській та медичній сферах - і конкретні результати, підтверджені на практиці.</p>
+      <p class="hero-sub fade">Консалтинг зі стратегічного та фінансового менеджменту, бізнес-аналітики і грантів. Понад 20 років на топ-позиціях у банківській та медичній сферах - і результати, підтверджені практикою.</p>
       <div class="hero-cta fade">
         <a class="btn btn-blue" href="#zayavka">Отримати безкоштовну консультацію <span class="aro"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <a class="btn btn-ghost" href="#poslugy">Наші послуги</a>
@@ -522,14 +545,14 @@ html:not(.js) .marquee-track{animation:none}
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Медичний менеджмент <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Гранти <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Бізнес-аналітика <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Стратегія <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>KPI <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Фінансове планування <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Оптимізація витрат <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Управління змінами <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
+    <span>Стратегічний менеджмент <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Фінансовий менеджмент <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Бізнес-аналітика <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Гранти <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>KPI <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Бюджетування <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Оптимізація витрат <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span><span>Менеджмент змін <i><svg viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-1px"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
   </div>
 </div>
 
 <div class="stats" aria-label="Ключові показники">
   <div class="wrap">
-    <div class="stat rv"><b><span class="num" data-count="20">20</span>+</b><span>років управлінського досвіду на топ-позиціях</span></div>
-    <div class="stat rv d1"><b><span class="num" data-count="250">250</span> млн</b><span>грн - річні бюджети під особистим управлінням</span></div>
+    <div class="stat rv"><b><span class="num" data-count="20">20</span>+</b><span>років досвіду на топ-позиціях</span></div>
+    <div class="stat rv d1"><b><span class="num" data-count="250">250</span> млн</b><span>грн - річні бюджети під особистою відповідальністю</span></div>
     <div class="stat rv d2"><b><span class="num" data-count="2">2</span></b><span>сектори глибокої експертизи - банківський та медичний</span></div>
     <div class="stat rv d3"><b><span class="num" data-count="4">4</span></b><span>напрями консалтингу - від фінансів до стратегії</span></div>
   </div>
@@ -548,39 +571,99 @@ html:not(.js) .marquee-track{animation:none}
         <div class="feat-grid">
           <div>
             <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
-<path d="M10 7v8M6 11h8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M5 30h7l4-9 6 15 5-11h5" stroke="#101116" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M32 25l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M34.5 15.5H42V23" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="29" cy="27" r="12.5" stroke="#101116" stroke-width="2.6"/>
+<circle cx="29" cy="27" r="5.8" stroke="#101116" stroke-width="2.6"/>
+<circle cx="29" cy="27" r="2" fill="#4169E1"/>
+<path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
 </svg></div>
             <div class="svc-top">
-              <h3>Медичний менеджмент</h3>
+              <h3>Стратегічний менеджмент</h3>
               <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </div>
-            <p>Трансформація КНП відповідно до реформи МОЗ і побудова фінансово стійкого, керованого закладу. Цей шлях пройдено зсередини - з відповідальністю за результат.</p>
-            <p class="svc-for">Для директорів КНП, приватних клінік та органів місцевого самоврядування - власників медзакладів</p>
+            <p>Стратегія, яка стає щоденною практикою: чіткі цілі, показники, відповідальні та контроль виконання. Від діагностики до вимірюваних змін - для медичних закладів, громад і бізнесу.</p>
+            <p class="svc-for">Для керівників і власників медзакладів, навчальних закладів, громад і бізнесу</p>
           </div>
           <div class="feat-details">
             <details open>
               <summary>Що входить</summary>
               <ul>
-                <li>Аудит поточного стану закладу та фінансового плану</li>
-                <li>Впровадження класичної системи менеджменту - планування, організація, мотивація, контроль</li>
-                <li>Оптимізація фінансового плану та статей витрат</li>
-                <li>Аутсорсинг: харчування, клінінг, охорона</li>
-                <li>Реорганізація підрозділів, розробка СОПів</li>
-                <li>Аналітичні панелі й дашборди для керівника</li>
+                <li>Діагностика організації: фінанси, процеси, структура</li>
+                <li>Стратегія розвитку з цілями, напрямами та індикаторами</li>
+                <li>Каскадування цілей до рівня підрозділів і KPI</li>
+                <li>Класична система менеджменту - планування, організація, мотивація, контроль</li>
+                <li>Оптимізація оргструктури, стандарти й регламенти (СОПи)</li>
+                <li>Трансформація медзакладів відповідно до реформи МОЗ</li>
               </ul>
             </details>
             <details>
               <summary>Підтверджено практикою</summary>
-              <p>Управління річним бюджетом лікарні до 250 млн грн; скорочення витрат без втрати якості завдяки аутсорсингу; успішне контрактування з НСЗУ і стабільне фінансування закладу.</p>
+              <p>Стратегії розвитку на 2027-2031 роки для багатопрофільної лікарні та автошколи - з цілями, заходами, відповідальними й системою моніторингу; система менеджменту, впроваджена в обласній лікарні; реорганізації підрозділів у банку та лікарні.</p>
             </details>
           </div>
         </div>
       </article>
 
+      <article class="svc rv">
+        <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+<rect x="6" y="33" width="22" height="7" rx="3.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="6" y="24" width="22" height="7" rx="3.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="6" y="15" width="22" height="7" rx="3.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
+<path d="M32 23l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M34.5 13.5H42V21" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        <div class="svc-top">
+          <h3>Фінансовий менеджмент</h3>
+          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <p>Фінанси, якими можна керувати: прозорий бюджет, контроль витрат і резерви, знайдені без шкоди для якості.</p>
+        <details>
+          <summary>Що входить</summary>
+          <ul>
+            <li>Аудит фінансового плану та структури витрат</li>
+            <li>Бюджетування і контроль виконання бюджету</li>
+            <li>Оптимізація витрат і аутсорсинг непрофільних функцій</li>
+            <li>Планування закупівель і собівартість послуг</li>
+            <li>Фінансова модель і сценарії на 3 роки</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Підтверджено практикою</summary>
+          <p>Управління річним бюджетом лікарні до 250 млн грн; скорочення витрат без втрати якості завдяки аутсорсингу харчування, клінінгу та охорони; успішне контрактування з НСЗУ і стабільне фінансування закладу.</p>
+        </details>
+        <p class="svc-for">Для керівників і фінансових служб медзакладів, комунальних підприємств і бізнесу</p>
+      </article>
+
       <article class="svc rv d1">
+        <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+<rect x="8" y="27" width="7" height="14" rx="1.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="20" y="21" width="7" height="20" rx="1.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="32" y="13" width="7" height="28" rx="1.5" fill="#4169E1"/>
+<path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+        <div class="svc-top">
+          <h3>Бізнес-аналітика</h3>
+          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <p>Рішення на основі даних, а не інтуїції: прозора система показників, яка показує реальний стан справ.</p>
+        <details>
+          <summary>Що входить</summary>
+          <ul>
+            <li>Розробка та впровадження систем KPI</li>
+            <li>Аналітичні панелі та дашборди</li>
+            <li>Аналіз фінансових показників і структури витрат</li>
+            <li>Аналіз клієнтського портфеля та продуктів</li>
+            <li>Регулярний звіт для керівника</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Підтверджено практикою</summary>
+          <p>Впроваджені KPI-системи для підрозділів банку та лікарні; підвищення фінансових показників роздрібного бізнесу філіалу; дашборди, якими керівництво користується щодня.</p>
+        </details>
+        <p class="svc-for">Для керівників медзакладів, фінансових установ і власників бізнесу</p>
+      </article>
+
+      <article class="svc rv d2">
         <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
 <rect x="9" y="6" width="22" height="30" rx="3" stroke="#101116" stroke-width="2.6"/>
 <path d="M14 14h12M14 20h12M14 26h7" stroke="#101116" stroke-width="2.2" stroke-linecap="round"/>
@@ -607,65 +690,6 @@ html:not(.js) .marquee-track{animation:none}
           <p>Досвід написання грантових заявок поєднано з 20+ роками фінансового планування на рівні обласних установ: заявки переконливі для донорів, а бюджети витримують перевірки.</p>
         </details>
         <p class="svc-for">Для медзакладів, громадських організацій, громад, малого та середнього бізнесу</p>
-      </article>
-
-      <article class="svc rv">
-        <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
-<rect x="8" y="27" width="7" height="14" rx="1.5" stroke="#101116" stroke-width="2.6"/>
-<rect x="20" y="21" width="7" height="20" rx="1.5" stroke="#101116" stroke-width="2.6"/>
-<rect x="32" y="13" width="7" height="28" rx="1.5" fill="#4169E1"/>
-<path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg></div>
-        <div class="svc-top">
-          <h3>Бізнес-аналітика</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Рішення на основі даних, а не інтуїції: прозора система показників, яка показує реальний стан справ.</p>
-        <details>
-          <summary>Що входить</summary>
-          <ul>
-            <li>Розробка та впровадження систем KPI</li>
-            <li>Аналітичні панелі та дашборди</li>
-            <li>Аналіз фінансових показників і структури витрат</li>
-            <li>Аналіз клієнтського портфеля та продуктів</li>
-            <li>Регулярний управлінський звіт для керівника</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Підтверджено практикою</summary>
-          <p>Впроваджені KPI-системи для підрозділів банку та лікарні; підвищення фінансових показників роздрібного бізнесу філіалу; дашборди, якими керівництво користується щодня.</p>
-        </details>
-        <p class="svc-for">Для керівників медзакладів, фінансових установ і власників бізнесу</p>
-      </article>
-
-      <article class="svc rv d1">
-        <div class="svc-ill" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34" fill="none">
-<circle cx="29" cy="27" r="12.5" stroke="#101116" stroke-width="2.6"/>
-<circle cx="29" cy="27" r="5.8" stroke="#101116" stroke-width="2.6"/>
-<circle cx="29" cy="27" r="2" fill="#4169E1"/>
-<path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
-</svg></div>
-        <div class="svc-top">
-          <h3>Стратегія</h3>
-          <span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </div>
-        <p>Стратегія як робочий інструмент, а не документ «для полиці»: цілі, показники, відповідальні та контроль виконання.</p>
-        <details>
-          <summary>Що входить</summary>
-          <ul>
-            <li>Розробка стратегії розвитку організації</li>
-            <li>Каскадування цілей до рівня підрозділів та KPI</li>
-            <li>Удосконалення організаційної структури</li>
-            <li>Впровадження стандартів і регламентів (СОПів)</li>
-            <li>Система контролю виконання та коригування планів</li>
-          </ul>
-        </details>
-        <details>
-          <summary>Підтверджено практикою</summary>
-          <p>Розроблені стратегії впроваджені й працюють у великих організаціях; проведені реорганізації підрозділів у банку та лікарні; стандарти, що працюють і після завершення проєкту.</p>
-        </details>
-        <p class="svc-for">Для керівників і власників, які хочуть перейти від «гасіння пожеж» до системного управління</p>
       </article>
 
       <article class="svc svc-feat rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
@@ -728,7 +752,7 @@ html:not(.js) .marquee-track{animation:none}
     <div class="sec-head rv">
       <p class="eyebrow">Про нас</p>
       <h2 class="h2">Досвід, перевірений практикою</h2>
-      <p>Працюємо з медичними закладами та бізнесом по всій Україні - онлайн і на місці, від разової консультації до супроводу змін.</p>
+      <p>Працюємо з медичними закладами, громадами та бізнесом по всій Україні - онлайн і на місці, від разової консультації до супроводу змін.</p>
     </div>
     <div class="exp-row rv d1">
         <div class="exp">
@@ -813,7 +837,7 @@ html:not(.js) .marquee-track{animation:none}
         </div>
         <fieldset class="fld">
           <legend>Що вас цікавить <span class="opt">- необовʼязково</span></legend>
-          <div class="topics"><label class="chip"><input type="checkbox" name="Напрям" value="Медичний менеджмент"><span>Медичний менеджмент</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Гранти"><span>Гранти</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Бізнес-аналітика"><span>Бізнес-аналітика</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Стратегія"><span>Стратегія</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Інше"><span>Інше</span></label></div>
+          <div class="topics"><label class="chip"><input type="checkbox" name="Напрям" value="Стратегічний менеджмент"><span>Стратегічний менеджмент</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Фінансовий менеджмент"><span>Фінансовий менеджмент</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Бізнес-аналітика"><span>Бізнес-аналітика</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Гранти"><span>Гранти</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Інше"><span>Інше</span></label></div>
         </fieldset>
         <div class="fld">
           <label for="f-msg">Коротко про задачу <span class="opt">- необовʼязково</span></label>
