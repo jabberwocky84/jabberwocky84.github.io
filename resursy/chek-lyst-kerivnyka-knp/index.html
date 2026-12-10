@@ -664,8 +664,8 @@ section.pg.alt{background:var(--cloud)}
           <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
           <div class="lm-fields">
             <div class="fld">
-              <label for="lm-name">Імʼя</label>
-              <input id="lm-name" name="Імʼя" type="text" autocomplete="name" placeholder="Як до вас звертатися" aria-describedby="e-lm-name" required>
+              <label for="lm-name">Ім’я</label>
+              <input id="lm-name" name="Ім’я" type="text" autocomplete="name" placeholder="Як до вас звертатися" aria-describedby="e-lm-name" required>
               <p class="fld-msg" id="e-lm-name">Вкажіть, як до вас звертатися</p>
             </div>
             <div class="fld">
@@ -686,9 +686,9 @@ section.pg.alt{background:var(--cloud)}
     </div>
   </div>
 </section>
-<section class="pg alt"><div class="wrap" style="display:block"><h2>10 кроків чек-листа</h2><p class="sub">Кожен крок - три запитання для самоперевірки і тривожна ознака, на яку варто звернути увагу.</p><ol class="steps"><li><b>Фінансовий план - робочий інструмент, а не формальність</b></li><li><b>Структура доходів під контролем</b></li><li><b>Пакети медичних гарантій</b></li><li><b>Повнота даних для НСЗУ</b></li><li><b>Структура витрат</b></li><li><b>Непрофільні функції</b></li><li><b>Кадри і мотивація</b></li><li><b>Використання ресурсів</b></li><li><b>Звітність для керівника</b></li><li><b>Розвиток і додаткові джерела</b></li></ol></div></section><section class="pg"><div class="wrap" style="display:block"><h2>Повʼязані напрями</h2><div class="links"><a href="/posluhy/stratehichnyi-menedzhment/">Стратегічний менеджмент</a><a href="/posluhy/finansovyi-menedzhment/">Фінансовий менеджмент</a><a href="/posluhy/biznes-analityka/">Бізнес-аналітика</a><a href="/posluhy/hranty/">Гранти</a><a href="/haluzi/medzaklady/">Для КНП і медзакладів</a><a href="/keisy/">Кейси</a><a href="/eksperty/anatolii-kyryliuk/">Експерт: Анатолій Кирилюк</a><a href="/pytannia/">Питання та відповіді</a></div></div></section>
+<section class="pg alt"><div class="wrap" style="display:block"><h2>10 кроків чек-листа</h2><p class="sub">Кожен крок - три запитання для самоперевірки і тривожна ознака, на яку варто звернути увагу.</p><ol class="steps"><li><b>Фінансовий план - робочий інструмент, а не формальність</b></li><li><b>Структура доходів під контролем</b></li><li><b>Пакети медичних гарантій</b></li><li><b>Повнота даних для НСЗУ</b></li><li><b>Структура витрат</b></li><li><b>Непрофільні функції</b></li><li><b>Кадри і мотивація</b></li><li><b>Використання ресурсів</b></li><li><b>Звітність для керівника</b></li><li><b>Розвиток і додаткові джерела</b></li></ol></div></section><section class="pg"><div class="wrap" style="display:block"><h2>Пов’язані напрями</h2><div class="links"><a href="/posluhy/stratehichnyi-menedzhment/">Стратегічний менеджмент</a><a href="/posluhy/finansovyi-menedzhment/">Фінансовий менеджмент</a><a href="/posluhy/biznes-analityka/">Бізнес-аналітика</a><a href="/posluhy/hranty/">Гранти</a><a href="/haluzi/medzaklady/">Для КНП і медзакладів</a><a href="/keisy/">Кейси</a><a href="/eksperty/anatolii-kyryliuk/">Експерт: Анатолій Кирилюк</a><a href="/pytannia/">Питання та відповіді</a></div></div></section>
 <section class="pg"><div class="wrap"><div class="cta-band">
-  <div><h2>Обговоримо вашу задачу</h2><p>Перша розмова - безкоштовно і без зобовʼязань. Окреслимо пріоритети та конкретні наступні кроки.</p></div>
+  <div><h2>Обговоримо вашу задачу</h2><p>Перша розмова - безкоштовно і без зобов’язань. Окреслимо пріоритети та конкретні наступні кроки.</p></div>
   <div class="btns"><a class="btn btn-light" href="/#zayavka">Залишити заявку <span class="aro"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="btn btn-dgh" href="tel:+380500275821">Зателефонувати</a></div>
 </div></div></section>
 </main>
@@ -736,7 +736,7 @@ document.body.classList.add('loaded');
     var t = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 15000);
     fetch(f.action, {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ access_key: f.querySelector('[name="access_key"]').value, subject: 'Запит чек-листа КНП з сайту', from_name: 'Kyryliuk Consulting website', 'Імʼя': nm.value.trim(), 'Email': em.value.trim(), replyto: em.value.trim() }),
+      body: JSON.stringify({ access_key: f.querySelector('[name="access_key"]').value, subject: 'Запит чек-листа КНП з сайту', from_name: 'Kyryliuk Consulting website', 'Ім’я': nm.value.trim(), 'Email': em.value.trim(), replyto: em.value.trim() }),
       signal: ctrl ? ctrl.signal : undefined
     }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && String(j.success) === 'true'; }); })
       .then(function(ok){
@@ -744,7 +744,7 @@ document.body.classList.add('loaded');
         if(ok){ card.classList.add('sent'); done.focus(); }
         else { al.innerHTML = 'Не вдалося надіслати запит, але чек-лист можна <a href="/checklist-knp.pdf" download>завантажити тут</a>.'; al.classList.add('show'); }
       })
-      .catch(function(){ clearTimeout(t); busy(false); al.innerHTML = 'Немає звʼязку з інтернетом. Спробуйте ще раз або <a href="/checklist-knp.pdf" download>завантажте чек-лист тут</a>.'; al.classList.add('show'); });
+      .catch(function(){ clearTimeout(t); busy(false); al.innerHTML = 'Немає зв’язку з інтернетом. Спробуйте ще раз або <a href="/checklist-knp.pdf" download>завантажте чек-лист тут</a>.'; al.classList.add('show'); });
   });
 })();
 </script>
