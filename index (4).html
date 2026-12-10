@@ -500,14 +500,6 @@ section{padding:110px 0}
 .feat-grid .svc-top+p{margin:14px 0 18px;color:var(--ink-soft);font-size:16.5px}
 .svc-more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;font-size:14.5px;color:var(--blue-dark)}
 .svc-more:hover{color:var(--blue)}
-.about-top{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:72px;align-items:start;margin-bottom:60px}
-.about-top .sec-head{margin-bottom:0}
-.about-photo{margin:0}
-.about-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;background:#8a8a8c}
-.about-photo figcaption{display:flex;gap:10px;align-items:baseline;margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.about-photo figcaption b{color:var(--ink);font-weight:500}
-.about-photo figcaption span::before{content:"· ";}
-@media (max-width:860px){.about-top{grid-template-columns:1fr;gap:32px;margin-bottom:40px}.about-photo{max-width:280px}}
 .about-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px!important}
 .about-links a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:15px;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;padding:26px 24px 18px;border-bottom:1px solid #1D1F29;font-size:14px}
@@ -695,13 +687,10 @@ html:not(.js) .marquee-track{animation:none}
 <section id="pro-nas" class="about">
   <img class="about-mark" src="data:image/png;base64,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" alt="" aria-hidden="true">
   <div class="wrap">
-    <div class="about-top">
     <div class="sec-head rv">
       <p class="eyebrow">O nas</p>
       <h2 class="h2">Doświadczenie sprawdzone w praktyce</h2>
       <p>Pracujemy z placówkami medycznymi, samorządami i firmami w całej Ukrainie - online i na miejscu, od jednorazowej konsultacji po wsparcie zmian.</p>
-    </div>
-    <figure class="about-photo rv d1"><picture><source srcset="/img/anatolii-kyryliuk.webp" type="image/webp"><img src="/img/anatolii-kyryliuk.jpg" width="720" height="900" loading="lazy" alt="Anatolii Kyryliuk, założyciel Kyryliuk Consulting"></picture><figcaption><b>Anatolii Kyryliuk</b><span>Założyciel</span></figcaption></figure>
     </div>
     <div class="exp-row rv d1">
         <div class="exp">
