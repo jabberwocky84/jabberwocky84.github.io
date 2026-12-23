@@ -4,7 +4,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Стратегічний менеджмент і консалтинг - Kyryliuk Consulting</title>
+<title>Консалтинг для лікарень, громад і бізнесу - Kyryliuk Consulting</title>
 <!-- build: v6-multilang-ua -->
 <meta name="description" content="Кирилюк Консалтинг: стратегічний і фінансовий менеджмент, бізнес-аналітика та гранти для медичних закладів, громад і бізнесу. Рівне · вся Україна · онлайн.">
 <meta property="og:title" content="Kyryliuk Consulting - менеджмент, який працює">
@@ -77,28 +77,28 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Стратегічний менеджмент"
+          "name": "Розробка стратегії розвитку"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Фінансовий менеджмент"
+          "name": "Фінансовий план і контроль витрат"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Бізнес-аналітика"
+          "name": "Система KPI і бізнес-аналітика"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Гранти"
+          "name": "Гранти для медзакладів, громад і бізнесу"
         }
       }
     ]
@@ -599,12 +599,18 @@ html:not(.js) .marquee-track{animation:none}
 .svc details>:not(summary),.faq details>:not(summary){transition:opacity .4s ease}
 .svc details:not(.is-open)>:not(summary),.faq details:not(.is-open)>:not(summary){opacity:0}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://kyryliuk-consulting.com.ua/#site","url":"https://kyryliuk-consulting.com.ua/","name":"Kyryliuk Consulting","alternateName":"Кирилюк Консалтинг","inLanguage":["uk","en","pl"],"publisher":{"@id":"https://kyryliuk-consulting.com.ua/#org"}}</script>
 <style>
 /* новий дизайн */
 /* шапка */
 .n .brand{flex:none}.n .nav a{white-space:nowrap}
 @media(min-width:1041px) and (max-width:1180px){.n .nav{gap:22px}}
 @media(min-width:761px) and (max-width:1040px){.n .burger{display:block}.n .nav{position:fixed;inset:78px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(16,17,22,.25);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 22px;display:none}.n .nav.open{display:flex}.n .nav>a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}.n .nav>a:not(.btn)::after{display:none}.n .nav .btn{margin-top:16px;justify-content:center}.n .site-head .lang{align-self:flex-start;margin-top:16px}}
+
+.n .nav a[aria-current]:not(.btn){color:var(--blue-dark)}.n .lang a[aria-current]{color:#fff!important}
+@media(min-width:1041px){.n .nav>a[aria-current]:not(.btn)::after{transform:scaleX(1)!important;width:100%!important;opacity:1}}
+.n .foot-legal{opacity:1;color:#8E93A3}.n .lm-card .eyebrow{color:var(--blue-dark)}.n .lm-card .f-note{color:var(--ink-soft)}
+.nwr{white-space:nowrap}
 body.n .hero .wrap{grid-template-columns:1.08fr .92fr;gap:48px}
 body.n .hero{padding:150px 0 72px}
 /* заголовок: слова виринають з легким розмиттям */
@@ -629,10 +635,54 @@ body.n.loaded .hero h1 .line{transform:none;filter:none;opacity:1}
 .lb a.on{border-color:var(--blue)}.lb a.on b{color:var(--blue)}.lb a.on span{color:var(--ink)}
 /* підсвітка карток під курсором */
 body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--mx,-300px) var(--my,-300px),rgba(65,105,225,.10),transparent 70%)}
+/* галочки замість стрілок у переліках: стрілка лишається тільки там, де є посилання */
+.svc-res li::before,.ticks li::before{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 8.6 6.3 12.4 13.5 4.6' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2.5 8.6 6.3 12.4 13.5 4.6' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;width:14px;height:14px}
+/* картки послуг: рядки на одній лінії */
+body.n .svc-feat .feat-grid{align-items:center}body.n .svc-feat .svc-res{padding-top:0}
+@media(min-width:761px){@supports(grid-template-rows:subgrid){
+ body.n .services-grid>.svc:not(.svc-feat){display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;justify-items:start}
+ body.n .services-grid>.svc:not(.svc-feat)>*{width:100%}
+ body.n .services-grid>.svc:not(.svc-feat)>.svc-ill{width:64px}
+ body.n .services-grid>.svc:not(.svc-feat) .svc-proof{margin-top:0}
+ body.n .services-grid>.svc:not(.svc-feat) .svc-more{width:auto}
+ body.n .services-grid>.svc:not(.svc-feat) .svc-res{align-content:start}
+ body.n .services-grid{row-gap:22px}
+}}
+/* перший екран: вибраний напрям */
+.lb .it{cursor:pointer;text-decoration:none}@media(hover:hover){.lb .it:hover b{color:var(--blue-dark)}}.st i{cursor:pointer}
+.lb .it:focus-visible,.hp-x:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.hps{display:none;position:relative}
+.hpn{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s var(--ease),visibility 0s .35s}
+.hpn.on{visibility:visible;opacity:1;transform:none;transition:opacity .4s .08s,transform .5s .08s var(--ease)}
+.hp-t{font:600 clamp(25px,2.7vw,36px)/1.16 var(--display);text-transform:uppercase;color:var(--ink);padding-right:52px}
+.hp-s{margin:12px 0 16px;font-size:17px;line-height:1.6;color:var(--ink-soft)}
+.hpn .svc-res{margin-bottom:22px;gap:8px}.hp-b{display:flex;flex-wrap:wrap;gap:12px}
+.hp-x{position:absolute;right:0;top:0;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink-soft);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,color .2s}.hp-x:hover{border-color:var(--blue);color:var(--blue)}
+.hero.act .hps{display:grid}
+.hero.act :is(.hero-sub,.hero-cta,.hero-note){display:none}
+.hero.act .wrap>div:first-child{grid-column:1/-1}
+body.n .hero.act .wrap{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:26px 52px;align-content:start}
+.hero.act .iso{justify-self:start}
+@media(min-width:961px){body.n .hero.act{padding-bottom:44px}.hps{align-self:start}.hero.act h1 .mask{display:inline-block}.hero.act h1 .mask+.mask{margin-left:.24em}body.n .hero.act h1{font-size:clamp(40px,5vw,66px)}.hero.act .stage{height:340px}}
+@media(min-width:1100px){.hp-b{flex-wrap:nowrap}.hp-b .btn{padding:16px 17px;font-size:15px;white-space:nowrap}}
+.hero h1{view-transition-name:hero-h}.hero .iso{view-transition-name:hero-iso}.hps{view-transition-name:hero-p}
+::view-transition-group(hero-h),::view-transition-group(hero-iso){animation-duration:.6s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
+/* матеріали */
+.mat{padding:0 0 100px}.mat .sec-head{margin-bottom:30px}
+.mat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.mat-c{display:flex;flex-direction:column;border-radius:18px;padding:30px 32px;background:var(--tint);transition:transform .3s var(--ease),box-shadow .3s}
+.mat-art{background:var(--dark);color:#fff}
+@media(hover:hover){.mat-c:hover{transform:translateY(-4px);box-shadow:0 24px 50px -34px rgba(16,17,22,.5)}}
+.mat-k{font-size:13.5px;color:var(--blue-dark);font-weight:500}.mat-c b{font:600 clamp(21px,2.2vw,27px)/1.2 var(--display);text-transform:uppercase;margin:10px 0 10px}
+.mat-t{color:var(--ink-soft);font-size:16px;line-height:1.6;margin-bottom:20px}.mat-l{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--blue-dark)}
+.mat-art .mat-k,.mat-art .mat-l{color:#9DB3FF}.mat-art .mat-t{color:#C6CAD6}
 @media(max-width:960px){
  body.n .hero .wrap{grid-template-columns:minmax(0,1fr);gap:26px}
+ body.n .hero.act .wrap{grid-template-columns:minmax(0,1fr);gap:18px}.hero.act .iso{justify-self:center}
 }
 @media(max-width:760px){
+ .mat{padding:0 0 60px}.mat-c{padding:22px 20px}
  body.n .hero{padding:104px 0 34px}
  body.n .hero h1{font-size:clamp(35px,11.2vw,56px)}
  body.n .hero .hero-sub{margin:16px 0 20px;font-size:16px;line-height:1.6}
@@ -723,7 +773,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 <circle cx="29" cy="27" r="5.8" stroke="#101116" stroke-width="2.6"/>
 <circle cx="29" cy="27" r="2" fill="#4169E1"/>
 <path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
-</svg></i></div></div><div class="lb" role="group" aria-label="Напрями роботи"><a class="it on" data-i="0" href="/posluhy/stratehichnyi-menedzhment/"><b>Стратегія</b><span>Чіткі цілі та пріоритети на <em>3-5 років</em></span></a><a class="it " data-i="1" href="/posluhy/finansovyi-menedzhment/"><b>Фінанси</b><span>Збалансований фінансовий план</span></a><a class="it " data-i="2" href="/posluhy/biznes-analityka/"><b>Аналітика</b><span>Рішення на основі даних</span></a><a class="it " data-i="3" href="/posluhy/hranty/"><b>Гранти</b><span>Ресурс для розвитку</span></a></div></div>
+</svg></i></div></div><div class="lb" role="group" aria-label="Напрями роботи"><a class="it on" data-i="0" href="/posluhy/stratehichnyi-menedzhment/" id="ht0"><b>Стратегія</b><span>Чіткі цілі та пріоритети на <em>3-5 років</em></span></a><a class="it " data-i="1" href="/posluhy/finansovyi-menedzhment/" id="ht1"><b>Фінанси</b><span>Збалансований фінансовий план</span></a><a class="it " data-i="2" href="/posluhy/biznes-analityka/" id="ht2"><b>Аналітика</b><span>Рішення на основі даних</span></a><a class="it " data-i="3" href="/posluhy/hranty/" id="ht3"><b>Гранти</b><span>Ресурс для розвитку</span></a></div></div><div class="hps"><div class="hpn" id="hp0" role="tabpanel" aria-labelledby="ht0"><p class="hp-t">Стратегія на 3-5 років, яку виконують</p><p class="hp-s">Разом з вашою командою визначаємо цілі, показники і план заходів. Стратегія пов’язана з бюджетом, тому її реально виконати.</p><ul class="svc-res"><li>Аналіз поточного стану і пріоритети</li><li>Заходи зі строками, відповідальними і джерелами фінансування</li><li>Документ, який можна затвердити на сесії ради</li></ul><div class="hp-b"><a class="btn btn-blue" href="/posluhy/stratehichnyi-menedzhment/">Докладніше про стратегію <span class="aro"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="btn btn-ghost" href="#zayavka">Безкоштовна консультація</a></div></div><div class="hpn" id="hp1" role="tabpanel" aria-labelledby="ht1"><p class="hp-t">Фінансовий план без касових розривів</p><p class="hp-s">Складаємо збалансований план, рахуємо сценарії доходів і прогноз коштів по місяцях. Керівник бачить проблему до того, як забракне грошей.</p><ul class="svc-res"><li>Фінансовий план з обґрунтуванням</li><li>Резерви економії без втрати якості</li><li>Щомісячний контроль: план, факт, причини відхилень</li></ul><div class="hp-b"><a class="btn btn-blue" href="/posluhy/finansovyi-menedzhment/">Докладніше про фінансовий план <span class="aro"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="btn btn-ghost" href="#zayavka">Безкоштовна консультація</a></div></div><div class="hpn" id="hp2" role="tabpanel" aria-labelledby="ht2"><p class="hp-t">Показники замість здогадів</p><p class="hp-s">Обираємо кілька показників, які справді впливають на рішення, і налагоджуємо короткий регулярний звіт для керівника.</p><ul class="svc-res"><li>Ціль і відповідальний за кожен показник</li><li>Відхилення видно вчасно</li><li>Починаємо з даних, які у вас уже є</li></ul><div class="hp-b"><a class="btn btn-blue" href="/posluhy/biznes-analityka/">Докладніше про KPI <span class="aro"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="btn btn-ghost" href="#zayavka">Безкоштовна консультація</a></div></div><div class="hpn" id="hp3" role="tabpanel" aria-labelledby="ht3"><p class="hp-t">Гранти: від ідеї до звіту донору</p><p class="hp-s">Добираємо програму під вашу потребу, готуємо заявку і бюджет, а після отримання гранту допомагаємо зі звітністю.</p><ul class="svc-res"><li>Програми, що відповідають вашим цілям</li><li>Заявка з обґрунтованим бюджетом</li><li>Супровід реалізації проєкту</li></ul><div class="hp-b"><a class="btn btn-blue" href="/posluhy/hranty/">Докладніше про гранти <span class="aro"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="btn btn-ghost" href="#zayavka">Безкоштовна консультація</a></div></div><button class="hp-x" type="button" aria-label="Закрити опис"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
   </div>
 </section>
 
@@ -732,7 +782,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
   <div class="wrap">
     <div class="stat rv"><b><span class="num" data-count="35">35</span>+</b><span>років у фінансах і менеджменті</span></div>
     <div class="stat rv d1"><b>до&nbsp;<span class="num" data-count="250">250</span> млн</b><span>грн - річні бюджети під особистою відповідальністю</span></div>
-    <div class="stat rv d2"><b><span class="num" data-count="200">200</span></b><span>працівників у підпорядкуванні - мережа відділень банку</span></div>
+    <div class="stat rv d2"><b>до&nbsp;<span class="num" data-count="200">200</span></b><span>працівників у підпорядкуванні - мережа відділень банку</span></div>
     <div class="stat rv d3"><b><span class="num" data-count="10">10</span></b><span>років у керівництві обласної дитячої лікарні</span></div>
   </div>
 </div>
@@ -741,7 +791,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
   <div class="wrap">
     <div class="sec-head rv">
       <p class="eyebrow">Послуги</p>
-      <h2 class="h2">Чим ми допомагаємо</h2>
+      <h2 class="h2">Консалтинг для&nbsp;медзакладів, громад і&nbsp;бізнесу</h2>
       <p>Чотири напрями. В основі кожного - досвід керівника, а не теорія з підручника.</p>
     </div>
     <div class="services-grid">
@@ -754,9 +804,9 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 <circle cx="29" cy="27" r="2" fill="#4169E1"/>
 <path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
 </svg></div>
-            <div class="svc-top"><h3>Стратегічний менеджмент</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="svc-top"><h3>Стратегія розвитку на&nbsp;<span class="nwr">3-5&nbsp;років</span></h3></div>
             <p class="svc-prom">Стратегія, яка стає щоденною практикою, а не документом для полиці.</p>
-            <a class="svc-more ua-only" href="/posluhy/stratehichnyi-menedzhment/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="svc-more ua-only" href="/posluhy/stratehichnyi-menedzhment/">Докладніше про стратегію <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
           <div><ul class="svc-res"><li>Чіткі цілі та пріоритети на 3-5 років</li><li>Показники й відповідальні на кожному рівні</li><li>Регулярний контроль виконання і прозора звітність</li></ul></div>
         </div>
@@ -770,11 +820,11 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 <path d="M32 23l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
 <path d="M34.5 13.5H42V21" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top"><h3>Фінансовий менеджмент</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+        <div class="svc-top"><h3>Фінансовий план і&nbsp;скорочення витрат</h3></div>
         <p class="svc-prom">Фінанси, якими можна керувати: прозорий бюджет і резерви без втрати якості.</p>
         <ul class="svc-res"><li>Збалансований фінансовий план</li><li>Контроль витрат і знайдені резерви</li><li>Обґрунтовані рішення на роки вперед</li></ul>
         <p class="svc-proof">Річний бюджет лікарні до 250 млн грн під особистою відповідальністю.</p>
-        <a class="svc-more ua-only" href="/posluhy/finansovyi-menedzhment/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="svc-more ua-only" href="/posluhy/finansovyi-menedzhment/">Докладніше про фінансовий план <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc rv d1">
@@ -785,11 +835,11 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 <path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top"><h3>Бізнес-аналітика</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-        <p class="svc-prom">Рішення на основі даних, а не інтуїції.</p>
+        <div class="svc-top"><h3>Бізнес-аналітика і&nbsp;система KPI</h3></div>
+        <p class="svc-prom">Рішення на основі даних, а не інтуїції: видно, що йде за планом, а де потрібна ваша увага.</p>
         <ul class="svc-res"><li>Система ключових показників (KPI)</li><li>Прозора картина діяльності для керівника</li><li>Звітність, якою справді користуються</li></ul>
         <p class="svc-proof">Системи KPI, впроваджені в банку та обласній лікарні.</p>
-        <a class="svc-more ua-only" href="/posluhy/biznes-analityka/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="svc-more ua-only" href="/posluhy/biznes-analityka/">Докладніше про KPI <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc rv d2">
@@ -799,11 +849,11 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 <circle cx="33" cy="33" r="8.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
 <path d="M29.5 33l2.5 2.5 5-5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></div>
-        <div class="svc-top"><h3>Гранти</h3><span class="mark-aro" aria-hidden="true"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-        <p class="svc-prom">Грантове фінансування як реальний ресурс розвитку.</p>
+        <div class="svc-top"><h3>Гранти для&nbsp;лікарень і&nbsp;громад</h3></div>
+        <p class="svc-prom">Грантове фінансування як реальний ресурс розвитку: від вибору програми до звіту донору.</p>
         <ul class="svc-res"><li>Програми, що відповідають вашим цілям</li><li>Переконлива заявка й обґрунтований бюджет</li><li>Супровід до звіту перед донором</li></ul>
         <p class="svc-proof">35+ років фінансового планування - бюджети, що витримують перевірки донорів.</p>
-        <a class="svc-more ua-only" href="/posluhy/hranty/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="svc-more ua-only" href="/posluhy/hranty/">Докладніше про гранти <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
       <article class="svc svc-feat dk rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
@@ -821,12 +871,16 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 
 
 
-<section id="chek-lyst" class="lm-strip-sec">
+<section id="materialy" class="mat">
   <div class="wrap">
-    <a class="lm-strip rv" href="/korysne/#chek-lyst">
-      <span class="lm-strip-t"><b>Безкоштовно: чек-лист керівника КНП</b><span>10 кроків до фінансової стійкості медзакладу - приблизно 15 хвилин</span></span>
-      <span class="btn btn-blue">Отримати чек-лист <span class="aro"><svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-    </a>
+    <div class="sec-head rv">
+      <p class="eyebrow">Корисне</p>
+      <h2 class="h2">Матеріали для&nbsp;керівника КНП</h2>
+    </div>
+    <div class="mat-grid rv">
+      <a class="mat-c mat-art" href="/statti/finansovyi-plan-knp/"><span class="mat-k">Стаття · 10 хвилин</span><b>Як скласти фінансовий план КНП</b><span class="mat-t">Повний алгоритм за 8 кроків, щомісячний контроль виконання і типові помилки. З досвіду заступника директора обласної лікарні.</span><span class="mat-l">Читати статтю <svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      <a class="mat-c" href="/korysne/#chek-lyst"><span class="mat-k">Чек-лист · безкоштовно</span><b>Чек-лист керівника КНП</b><span class="mat-t">30 запитань про фінплан, доходи, витрати, кадри і звітність. Самоперевірка приблизно за 15 хвилин.</span><span class="mat-l">Отримати чек-лист <svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
   </div>
 </section>
 
@@ -835,7 +889,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
   <div class="wrap">
     <div class="sec-head rv">
       <p class="eyebrow">Про нас</p>
-      <h2 class="h2">Досвід, перевірений практикою</h2>
+      <h2 class="h2">35+ років досвіду: банки, державні фінанси, лікарня</h2>
       <p>Працюємо з медичними закладами, громадами та бізнесом по всій Україні - онлайн і на місці, від разової консультації до супроводу змін.</p>
       <p class="about-links ua-only"><a href="/pro-nas/">Хто ми, досвід і кейси <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/posluhy/medzaklady/">Консалтинг для КНП і медзакладів <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
     </div>
@@ -863,7 +917,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
   <div class="wrap cols">
     <div class="rv">
       <p class="eyebrow">Контакти</p>
-      <h2 class="h2">Почнімо з короткої розмови</h2>
+      <h2 class="h2">Безкоштовна консультація онлайн</h2>
       <p class="lead">Розкажіть про свою ситуацію - у першій розмові окреслимо пріоритети та конкретні наступні кроки. Безкоштовно і без зобов’язань.</p>
       <ul class="c-list">
         <li><span class="lbl">Email</span><a href="mailto:kyryliuk.consulting@gmail.com">kyryliuk.consulting@gmail.com</a></li>
@@ -877,7 +931,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
       <form id="lead-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
         <input type="hidden" name="access_key" value="b75ae886-725d-4a84-b6ac-7d76104ec132">
         <input type="hidden" name="from_name" value="Kyryliuk Consulting website">
-        <h3>Заявка на консультацію</h3>
+        <h3>Заявка на&nbsp;консультацію</h3>
         <p class="f-sub">Заповнення займе менше хвилини.</p>
         <input type="hidden" name="subject" value="Нова заявка з сайту kyryliuk-consulting.com.ua">
         <div class="hp" aria-hidden="true"><label>Не заповнюйте це поле <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
@@ -897,7 +951,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
         </div>
         <fieldset class="fld">
           <legend>Що вас цікавить <span class="opt">- необов’язково</span></legend>
-          <div class="topics"><label class="chip"><input type="checkbox" name="Напрям" value="Стратегічний менеджмент"><span>Стратегічний менеджмент</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Фінансовий менеджмент"><span>Фінансовий менеджмент</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Бізнес-аналітика"><span>Бізнес-аналітика</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Гранти"><span>Гранти</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Інше"><span>Інше</span></label></div>
+          <div class="topics"><label class="chip"><input type="checkbox" name="Напрям" value="Стратегія розвитку"><span>Стратегія розвитку</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Фінансовий план"><span>Фінансовий план</span></label><label class="chip"><input type="checkbox" name="Напрям" value="KPI і аналітика"><span>KPI і аналітика</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Гранти"><span>Гранти</span></label><label class="chip"><input type="checkbox" name="Напрям" value="Інше"><span>Інше</span></label></div>
         </fieldset>
         <div class="fld">
           <label for="f-msg">Коротко про завдання <span class="opt">- необов’язково</span></label>
@@ -919,7 +973,7 @@ body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--
 </main>
 
 
-<div class="mbar" id="mbar">
+<div class="mbar" id="mbar" role="region" aria-label="Швидкий зв’язок">
   <a class="btn btn-ghost" href="tel:+380500275821"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Подзвонити</a>
   <a class="btn btn-blue" href="#zayavka">Залишити заявку</a>
 </div>
@@ -1040,6 +1094,15 @@ if(marks.length && !reduce){
   var contactF = form.querySelector('#f-contact');
   var FALLBACK = 'Напишіть нам напряму: <a href="mailto:kyryliuk.consulting@gmail.com">kyryliuk.consulting@gmail.com</a> або <a href="tel:+380500275821">+38 050 027 58 21</a>.';
 
+  // напрям зі сторінки послуги або з відкритого опису на першому екрані
+  var TOPIC = {'stratehichnyi-menedzhment':0,'finansovyi-menedzhment':1,'biznes-analityka':2,'hranty':3,'finansovyi-plan-knp':1};
+  function refPath(){ try{ var u = new URL(document.referrer); return u.host === location.host ? u.pathname : ''; }catch(e){ return ''; } }
+  function fromPage(){ return refPath() || location.pathname; }
+  function pick(i){ var c = form.querySelectorAll('.topics input'); if(!c[i] || form.querySelector('.topics input:checked')) return; c[i].checked = true; }
+  var seg = refPath().split('/').filter(Boolean).pop();
+  if(location.hash === '#zayavka' && seg in TOPIC) pick(TOPIC[seg]);
+  document.addEventListener('click', function(e){ var p = e.target.closest && e.target.closest('.hpn'); if(p && e.target.closest('a[href="#zayavka"]')) pick(+p.id.slice(2)); });
+
   function isEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
   function isPhone(v){ return /^[+\d][\d\s()\-]{6,}$/.test(v) && v.replace(/\D/g,'').length >= 9; }
   function setErr(input, msg){
@@ -1081,6 +1144,7 @@ if(marks.length && !reduce){
     });
     var c = contactF.value.trim();
     if(isEmail(c)) data.replyto = c;
+    data['Сторінка'] = fromPage();
     busy(true);
     var ctrl = ('AbortController' in window) ? new AbortController() : null;
     var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 15000);
@@ -1093,7 +1157,7 @@ if(marks.length && !reduce){
       .then(function(res){
         clearTimeout(timer); busy(false);
         if(res.ok && String(res.j.success) === 'true'){
-          card.classList.add('sent'); form.reset(); done.focus();
+          card.classList.add('sent'); form.reset(); done.focus(); location.href = '/diakuiemo/';
         } else {
           fail('Не вдалося надіслати заявку.');
         }
@@ -1155,7 +1219,7 @@ if(marks.length && !reduce){
     }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && String(j.success) === 'true'; }); })
       .then(function(ok){
         clearTimeout(t); busy(false);
-        if(ok){ card.classList.add('sent'); done.focus(); }
+        if(ok){ card.classList.add('sent'); done.focus(); location.href = '/diakuiemo/chek-lyst/'; }
         else { al.innerHTML = 'Не вдалося надіслати запит, але чек-лист можна <a href="/checklist-knp.pdf" download>завантажити тут</a>.'; al.classList.add('show'); }
       })
       .catch(function(){ clearTimeout(t); busy(false); al.innerHTML = 'Немає зв’язку з інтернетом. Спробуйте ще раз або <a href="/checklist-knp.pdf" download>завантажте чек-лист тут</a>.'; al.classList.add('show'); });
@@ -1181,7 +1245,21 @@ if('IntersectionObserver' in window){
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05c8be7f80b74c209f026676e21864ad"}'></script><!-- End Cloudflare Web Analytics -->
 <script>(function(){
 var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll('.iso[data-cycle]').forEach(function(g){var i=0;if(still)return;setInterval(function(){if(document.hidden)return;i=(i+1)%4;g.querySelectorAll('[data-i]').forEach(function(e){e.classList.toggle('on',+e.dataset.i===i);e.classList.toggle('up',+e.dataset.i<i)})},2800)});
+document.querySelectorAll('.iso[data-cycle]').forEach(function(g){var i=0;if(still)return;setInterval(function(){if(document.hidden||g.closest('.act')||g.matches(':hover'))return;i=(i+1)%4;g.querySelectorAll('[data-i]').forEach(function(e){e.classList.toggle('on',+e.dataset.i===i);e.classList.toggle('up',+e.dataset.i<i)})},2800)});
+(function(){var H=document.querySelector('.hero'),ps=H&&H.querySelectorAll('.hpn');if(!ps||!ps.length)return;
+var g=H.querySelector('.iso'),W=H.querySelector('.wrap'),L=g.querySelector('.lb'),T=[].slice.call(L.querySelectorAll('.it')),cur=-1,mob=matchMedia('(max-width:960px)');
+L.setAttribute('role','tablist');T.forEach(function(t,i){t.setAttribute('role','tab');t.setAttribute('aria-controls','hp'+i);t.setAttribute('aria-selected','false')});
+function mark(i){g.querySelectorAll('[data-i]').forEach(function(e){e.classList.toggle('on',+e.dataset.i===i);e.classList.toggle('up',+e.dataset.i<i)});T.forEach(function(t,j){t.setAttribute('aria-selected',String(cur>-1&&j===i))})}
+function move(f){if(document.startViewTransition&&!still){var v=document.startViewTransition(f);v.finished.catch(function(){});v.ready.catch(function(){})}else f()}
+function show(i){var was=cur;cur=i;function f(){H.classList.add('act');ps.forEach(function(p,j){p.classList.toggle('on',j===i)});mark(i)}
+if(was<0){W.style.minHeight=mob.matches?'':W.offsetHeight+'px';move(function(){f();if(mob.matches)scrollTo({top:0,behavior:'instant'})})}else f()}
+function hide(){if(cur<0)return;var k=cur;cur=-1;move(function(){H.classList.remove('act');ps.forEach(function(p){p.classList.remove('on')});mark(k);W.style.minHeight=''});T[k].focus({preventScroll:true})}
+T.forEach(function(t,i){t.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();show(i)});
+t.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();var n=(i+d+4)%4;T[n].focus();if(cur>-1)show(n)}else if(e.key===' '){e.preventDefault();show(i)}})});
+g.querySelectorAll('.st i').forEach(function(e){e.addEventListener('click',function(){show(+e.dataset.i)})});
+H.querySelector('.hp-x').addEventListener('click',hide);addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
+mob.addEventListener('change',function(){W.style.minHeight=''})})();
+addEventListener('keydown',function(e){var n=document.getElementById('nav'),b=document.getElementById('burger');if(e.key==='Escape'&&n&&n.classList.contains('open')){b.click();b.focus()}});
 document.querySelectorAll('.svc').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')})});
 var rp=document.querySelector('.rp'),art=document.querySelector('.art');
 if(rp&&art){var hs=art.querySelectorAll('h2[id]'),ls=document.querySelectorAll('.st-toc a');var f=function(){var r=art.getBoundingClientRect(),k=-1;rp.style.transform='scaleX('+Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))+')';hs.forEach(function(h,j){if(h.getBoundingClientRect().top<160)k=j});ls.forEach(function(a,j){a.classList.toggle('on',j===k)})};addEventListener('scroll',f,{passive:true});f()}
