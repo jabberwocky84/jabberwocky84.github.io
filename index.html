@@ -599,8 +599,69 @@ html:not(.js) .marquee-track{animation:none}
 .svc details>:not(summary),.faq details>:not(summary){transition:opacity .4s ease}
 .svc details:not(.is-open)>:not(summary),.faq details:not(.is-open)>:not(summary){opacity:0}
 </style>
+<style>
+/* новий дизайн */
+/* шапка */
+.n .brand{flex:none}.n .nav a{white-space:nowrap}
+@media(min-width:1041px) and (max-width:1180px){.n .nav{gap:22px}}
+@media(min-width:761px) and (max-width:1040px){.n .burger{display:block}.n .nav{position:fixed;inset:78px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(16,17,22,.25);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 22px;display:none}.n .nav.open{display:flex}.n .nav>a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}.n .nav>a:not(.btn)::after{display:none}.n .nav .btn{margin-top:16px;justify-content:center}.n .site-head .lang{align-self:flex-start;margin-top:16px}}
+body.n .hero .wrap{grid-template-columns:1.08fr .92fr;gap:48px}
+body.n .hero{padding:150px 0 72px}
+/* заголовок: слова виринають з легким розмиттям */
+body.n .hero h1{line-height:1.1;white-space:nowrap;font-size:clamp(46px,6vw,82px)}
+body.n .hero h1 .mask{overflow:visible}
+body.n .hero h1 .line{transform:translateY(.35em);filter:blur(10px);opacity:0;transition:transform .8s var(--ease),filter .8s var(--ease),opacity .8s var(--ease)}
+body.n .hero h1 .mask:nth-child(2) .line{transition-delay:.14s}
+body.n.loaded .hero h1 .line{transform:none;filter:none;opacity:1}
+/* шари */
+.iso{width:100%;max-width:500px;justify-self:end}
+.iso{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px;align-items:center}
+.stage{height:400px;display:grid;place-items:center;perspective:1500px}
+.st{position:relative;width:168px;height:168px;transform-style:preserve-3d;transform:translateY(84px) rotateX(58deg) rotateZ(45deg)}
+.st i{position:absolute;inset:0;border-radius:22px;background:rgba(255,255,255,.94);border:1.5px solid #BFCAEB;display:grid;place-items:center;box-shadow:6px 6px 0 #DCE4FA,16px 16px 34px -10px rgba(46,79,191,.28);transform:translateZ(calc(var(--z)*58px));transition:transform .7s var(--ease),background .5s,border-color .5s,box-shadow .5s}
+.st i svg{opacity:.9}
+.st i.on{background:var(--blue);border-color:var(--blue);box-shadow:6px 6px 0 var(--blue-dark),18px 18px 40px -8px rgba(46,79,191,.5);transform:translateZ(calc(var(--z)*58px + 6px))}
+.st i.up{transform:translateZ(calc(var(--z)*58px + 44px))}
+.st i.on svg{filter:brightness(0) invert(1)}
+.lb a{display:block;padding:11px 0 11px 16px;border-left:2px solid var(--line);transition:border-color .4s}
+.lb b{display:block;font:600 21px/1.2 var(--display);text-transform:uppercase;color:var(--muted);transition:color .4s}
+.lb span{display:block;font-size:14px;line-height:1.4;color:var(--muted);margin-top:3px}
+.lb a.on{border-color:var(--blue)}.lb a.on b{color:var(--blue)}.lb a.on span{color:var(--ink)}
+/* підсвітка карток під курсором */
+body.n .svc:not([style]){background-image:radial-gradient(260px circle at var(--mx,-300px) var(--my,-300px),rgba(65,105,225,.10),transparent 70%)}
+@media(max-width:960px){
+ body.n .hero .wrap{grid-template-columns:minmax(0,1fr);gap:26px}
+}
+@media(max-width:760px){
+ body.n .hero{padding:104px 0 34px}
+ body.n .hero h1{font-size:clamp(35px,11.2vw,56px)}
+ body.n .hero .hero-sub{margin:16px 0 20px;font-size:16px;line-height:1.6}
+ body.n .hero .hero-note{margin-top:12px}
+ .stage{height:290px}.st{width:112px;height:112px;transform:translateY(58px) rotateX(58deg) rotateZ(45deg)}
+ .st i{--h:42px;transform:translateZ(calc(var(--z)*42px));border-radius:16px}.st i.on{transform:translateZ(calc(var(--z)*42px + 4px))}.st i.up{transform:translateZ(calc(var(--z)*42px + 30px))}
+ .st i svg{width:40px;height:40px}
+ .lb a{padding:8px 0 8px 12px}.lb b{font-size:18px}.lb span{font-size:13px}
+ /* цифри 2x2 */
+ body.n .stats .wrap{grid-template-columns:1fr 1fr;padding:0}
+ body.n .stat{padding:20px 18px;border-top:1px solid var(--line)!important}
+ body.n .stat:nth-child(-n+2){border-top:0!important}
+ body.n .stat:nth-child(even){border-left:1px solid var(--line)!important}
+ /* послуги компактно */
+ body.n .services-grid{gap:12px}
+ body.n .svc:not([style]){display:block;padding:18px 18px 18px 78px}
+ body.n .svc:not([style]) .svc-ill{position:absolute;left:18px;top:18px;width:46px;height:46px;border-radius:13px;margin:0}
+ body.n .svc:not([style]) .svc-ill svg{width:26px;height:26px}
+ body.n .svc:not([style]) h3{font-size:19px}
+ body.n .svc:not([style]) .svc-prom{margin:5px 0 0;font-size:15px;line-height:1.5}
+ body.n .svc:not([style]) :is(.svc-res,.svc-proof){display:none}
+ body.n .svc:not([style]) .svc-more{position:absolute;inset:0;margin:0;padding:0;font-size:0;border:0}
+ body.n .svc:not([style]) .svc-more svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){body.n .hero h1 .line{transform:none;filter:none;opacity:1}}
+.lb em{font-style:normal;white-space:nowrap}.lb .it{display:block;padding:11px 0 11px 16px;border-left:2px solid var(--line);transition:border-color .4s}.lb .it.on{border-color:var(--blue)}.lb .it.on b{color:var(--blue)}.lb .it.on span{color:var(--ink)}@media(max-width:760px){.lb .it{padding:8px 0 8px 12px}}
+</style>
 </head>
-<body>
+<body class="n">
 <a class="skip" href="#poslugy">Перейти до змісту</a>
 
 <header class="site-head" id="head">
@@ -640,17 +701,29 @@ html:not(.js) .marquee-track{animation:none}
       </div>
       <p class="hero-note fade">Перша розмова - безкоштовно і без зобов’язань.</p>
     </div>
-    <div class="hero-card" aria-hidden="true">
-      <div class="kpi-card">
-        <div class="kpi-top"><span>Ваш бізнес</span><span class="kpi-live">під контролем</span></div>
-        <div class="kpi-metric"><span>Дохід</span><b>зростає</b></div>
-        <div class="kpi-bars"><i></i><i></i><i></i><i></i><i class="on"></i></div>
-        <div class="kpi-row"><span>Витрати</span><b>оптимізовано</b></div>
-        <div class="kpi-row"><span>Процеси</span><b>прозорі та керовані</b></div>
-        <div class="kpi-row"><span>Рішення</span><b>на основі даних</b></div>
-        <div class="kpi-row"><span>Команда</span><b>працює на результат</b></div>
-      </div>
-    </div>
+    <div class="iso" data-cycle><div class="stage" aria-hidden="true"><div class="st"><i data-i="3" class="" style="--z:0"><svg viewBox="0 0 48 48" width="58" height="58" fill="none">
+<rect x="9" y="6" width="22" height="30" rx="3" stroke="#101116" stroke-width="2.6"/>
+<path d="M14 14h12M14 20h12M14 26h7" stroke="#101116" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="33" cy="33" r="8.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
+<path d="M29.5 33l2.5 2.5 5-5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></i><i data-i="2" class="" style="--z:1"><svg viewBox="0 0 48 48" width="58" height="58" fill="none">
+<rect x="8" y="27" width="7" height="14" rx="1.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="20" y="21" width="7" height="20" rx="1.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="32" y="13" width="7" height="28" rx="1.5" fill="#4169E1"/>
+<path d="M9 18l10-7 7 4 9-8" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29.5 7H35v5.5" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></i><i data-i="1" class="" style="--z:2"><svg viewBox="0 0 48 48" width="58" height="58" fill="none">
+<rect x="6" y="33" width="22" height="7" rx="3.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="6" y="24" width="22" height="7" rx="3.5" stroke="#101116" stroke-width="2.6"/>
+<rect x="6" y="15" width="22" height="7" rx="3.5" fill="#EDF1FD" stroke="#4169E1" stroke-width="2.6"/>
+<path d="M32 23l9-9" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M34.5 13.5H42V21" stroke="#4169E1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></i><i data-i="0" class="on" style="--z:3"><svg viewBox="0 0 48 48" width="58" height="58" fill="none">
+<circle cx="29" cy="27" r="12.5" stroke="#101116" stroke-width="2.6"/>
+<circle cx="29" cy="27" r="5.8" stroke="#101116" stroke-width="2.6"/>
+<circle cx="29" cy="27" r="2" fill="#4169E1"/>
+<path d="M5 43c9-4 7-16 15-21" stroke="#4169E1" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.5 6.5"/>
+</svg></i></div></div><div class="lb" role="group" aria-label="Напрями роботи"><a class="it on" data-i="0" href="/posluhy/stratehichnyi-menedzhment/"><b>Стратегія</b><span>Чіткі цілі та пріоритети на <em>3-5 років</em></span></a><a class="it " data-i="1" href="/posluhy/finansovyi-menedzhment/"><b>Фінанси</b><span>Збалансований фінансовий план</span></a><a class="it " data-i="2" href="/posluhy/biznes-analityka/"><b>Аналітика</b><span>Рішення на основі даних</span></a><a class="it " data-i="3" href="/posluhy/hranty/"><b>Гранти</b><span>Ресурс для розвитку</span></a></div></div>
   </div>
 </section>
 
@@ -733,7 +806,7 @@ html:not(.js) .marquee-track{animation:none}
         <a class="svc-more ua-only" href="/posluhy/hranty/">Детальніше про напрям <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </article>
 
-      <article class="svc svc-feat rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
+      <article class="svc svc-feat dk rv d2" style="justify-content:center;align-items:flex-start;background:var(--dark);border-color:var(--dark)">
         <h3 style="color:#fff;font-family:var(--display);font-weight:600;font-size:26px;text-transform:uppercase">Не знайшли своє завдання?</h3>
         <p style="color:#B9BDC9;margin:12px 0 22px;font-size:16px">Опишіть ситуацію - ми розберемося і запропонуємо перші кроки.</p>
         <div style="display:flex;flex-wrap:wrap;gap:12px">
@@ -1106,5 +1179,12 @@ if('IntersectionObserver' in window){
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05c8be7f80b74c209f026676e21864ad"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(function(){
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.iso[data-cycle]').forEach(function(g){var i=0;if(still)return;setInterval(function(){if(document.hidden)return;i=(i+1)%4;g.querySelectorAll('[data-i]').forEach(function(e){e.classList.toggle('on',+e.dataset.i===i);e.classList.toggle('up',+e.dataset.i<i)})},2800)});
+document.querySelectorAll('.svc').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')})});
+var rp=document.querySelector('.rp'),art=document.querySelector('.art');
+if(rp&&art){var hs=art.querySelectorAll('h2[id]'),ls=document.querySelectorAll('.st-toc a');var f=function(){var r=art.getBoundingClientRect(),k=-1;rp.style.transform='scaleX('+Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))+')';hs.forEach(function(h,j){if(h.getBoundingClientRect().top<160)k=j});ls.forEach(function(a,j){a.classList.toggle('on',j===k)})};addEventListener('scroll',f,{passive:true});f()}
+})();</script>
 </body>
 </html>
